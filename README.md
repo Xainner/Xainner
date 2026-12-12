@@ -81,15 +81,15 @@ Pickup football played like a console game: ranked cards, live scoreboard, MVP v
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://legadotico.renxaii.com"><img src="assets/card-legadotico.jpg" alt="Legado Tico" /></a>
-<b><a href="https://legadotico.renxaii.com">Legado Tico</a></b> · <sub>Solo, full stack + C++</sub><br>
-A WotLK fan server platform: a PayPal checkout delivered in-game by a <b>custom C++ AzerothCore module</b>, atomic and replay-tested.<br>
-<sub><code>PHP 8.3</code> <code>C++</code> <code>MySQL 8</code> <code>WebGL2</code> <code>Docker</code></sub>
+<a href="https://xhangar.xainner.com"><img src="assets/card-xhangar.jpg" alt="Xainner’s Hangar" /></a>
+<b><a href="https://xhangar.xainner.com">Xainner’s Hangar</a></b> · <sub>Solo, engine to Workshop</sub><br>
+An aviation mod for Project Zomboid with <b>its own flight engine</b>: ten aircraft, a flight plan on the game’s map, autopilot and auto-land, walk-in cabins and an airport map.<br>
+<sub><code>Lua</code> <code>Blender</code> <code>Python</code> <code>Astro</code> <code>GSAP</code></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://recetica.com"><img src="assets/card-recetica.jpg" alt="Recetica" /></a>
 <b><a href="https://recetica.com">Recetica</a></b> · <sub>Solo, product owner</sub><br>
-Recipes, a weekly planner, a pantry with expiry dates and a shopping list that converts units, with the <b>Rinari AI</b> assistant inside.<br>
+Recipes, a weekly planner, a pantry with expiry dates, the <b>cost of every plate</b> and a shopping list that converts units, with the <b>Rinari AI</b> assistant inside.<br>
 <sub><code>PHP</code> <code>CodeIgniter</code> <code>MySQL</code> <code>Capacitor</code></sub>
 </td>
 </tr>
